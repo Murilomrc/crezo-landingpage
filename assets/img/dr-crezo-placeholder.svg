@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img" aria-label="Espaço reservado para a foto do Dr. Crezo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B5C8C1"/>
+      <stop offset="1" stop-color="#F7F7F4"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <g fill="#236B68" opacity="0.5">
+    <circle cx="450" cy="300" r="115"/>
+    <path d="M450 440c-122 0-222 85-222 190v20h444v-20c0-105-100-190-222-190Z"/>
+  </g>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle" fill="#174B49">
+    <text x="450" y="760" font-size="44" font-weight="700">Foto em breve</text>
+    <text x="450" y="812" font-size="28" fill="#5c6663">Espaço reservado para a foto do Dr. Crezo</text>
+  </g>
+</svg>
