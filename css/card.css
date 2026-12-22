@@ -1,0 +1,267 @@
+/* =========================================================
+   Clínica Crezo — estilos do cartão de visitas digital
+   Depende dos tokens definidos em css/styles.css
+   ========================================================= */
+
+   body.card-page {
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: clamp(1rem, 3vw, 2.5rem);
+    background:
+      radial-gradient(50rem 28rem at 85% -5%, rgba(181, 200, 193, 0.55), transparent 60%),
+      radial-gradient(40rem 24rem at -10% 105%, rgba(35, 107, 104, 0.14), transparent 60%),
+      var(--color-background);
+  }
+  
+  .vcard {
+    width: min(100%, 420px);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+  }
+  
+  .vcard__header {
+    position: relative;
+    padding: 1.75rem 1.5rem 4.25rem;
+    background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
+    color: #fff;
+    text-align: center;
+  }
+  
+  .vcard__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: -0.02em;
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.95;
+  }
+  
+  .vcard__brand span {
+    color: var(--color-accent);
+    font-weight: 500;
+  }
+  
+  .vcard__avatar-wrap {
+    position: relative;
+    width: 124px;
+    height: 124px;
+    margin: -3.9rem auto 0;
+    border-radius: 50%;
+    padding: 4px;
+    background: var(--color-surface);
+    box-shadow: var(--shadow-md);
+    z-index: 2;
+    overflow: hidden; /* garante que o zoom fique contido no círculo */
+  }
+  
+  .vcard__avatar-wrap picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+  
+  .vcard__avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 10%;
+    transform: scale(1.45);
+    transform-origin: 50% 20%;
+    background: radial-gradient(circle at 50% 30%, #ffffff, #e6efec);
+  }
+  
+  .vcard__body {
+    padding: 1rem 1.5rem 1.75rem;
+    text-align: center;
+  }
+  
+  .vcard__name {
+    font-size: 1.55rem;
+    color: var(--color-text);
+  }
+  
+  .vcard__role {
+    margin-top: 0.25rem;
+    font-size: var(--fs-300);
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+  
+  .vcard__specialties {
+    margin-top: 0.65rem;
+    font-size: 0.9rem;
+    color: var(--color-muted);
+    line-height: 1.5;
+  }
+  
+  .vcard__actions {
+    display: grid;
+    gap: 0.65rem;
+    margin-top: 1.35rem;
+  }
+  
+  .vcard__quick {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.55rem;
+    margin-top: 0.25rem;
+  }
+  
+  .vcard__chip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    padding: 0.7rem 0.4rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-background);
+    color: var(--color-primary-dark);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+      transform var(--transition),
+      border-color var(--transition),
+      background-color var(--transition);
+  }
+  
+  .vcard__chip:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-accent);
+    background: var(--color-surface);
+  }
+  
+  .vcard__chip svg {
+    width: 20px;
+    height: 20px;
+    color: var(--color-primary);
+  }
+  
+  .vcard__info {
+    margin-top: 1.35rem;
+    padding-top: 1.15rem;
+    padding-left: 0;
+    border-top: 1px solid var(--color-border);
+    display: grid;
+    gap: 0.75rem;
+    text-align: left;
+    list-style: none;
+  }
+  
+  .vcard__info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-size: 0.88rem;
+    color: var(--color-muted);
+  }
+  
+  .vcard__info svg {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    color: var(--color-primary);
+  }
+  
+  .vcard__info a {
+    color: var(--color-text);
+    font-weight: 500;
+    text-decoration: none;
+  }
+  
+  .vcard__info a:hover {
+    color: var(--color-primary);
+    text-decoration: underline;
+  }
+  
+  .vcard__qr {
+    margin-top: 1.25rem;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    display: grid;
+    justify-items: center;
+    gap: 0.5rem;
+  }
+  
+  .vcard__qr[hidden] {
+    display: none;
+  }
+  
+  .vcard__qr img {
+    width: 168px;
+    height: 168px;
+    border-radius: 8px;
+    background: #fff;
+    padding: 8px;
+    border: 1px solid var(--color-border);
+  }
+  
+  .vcard__qr p {
+    font-size: 0.8rem;
+    color: var(--color-muted);
+  }
+  
+  .vcard__status {
+    min-height: 1.2em;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-primary-dark);
+  }
+  
+  .vcard__footer {
+    padding: 0.85rem 1.5rem;
+    border-top: 1px solid var(--color-border);
+    background: var(--color-background);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--color-muted);
+  }
+  
+  .vcard__footer button {
+    background: none;
+    border: 0;
+    padding: 0.25rem 0;
+    font-weight: 600;
+    color: var(--color-primary-dark);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  
+  @media print {
+    body.card-page {
+      background: #fff;
+      padding: 0;
+    }
+  
+    .vcard {
+      box-shadow: none;
+      border: 1px solid #ccc;
+    }
+  
+    .vcard__actions,
+    .vcard__footer {
+      display: none;
+    }
+  
+    .vcard__qr {
+      display: grid !important;
+    }
+  }

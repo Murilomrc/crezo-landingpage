@@ -275,10 +275,17 @@
     <!-- O DENTISTA -->
     <section class="section section--surface" id="dentista" aria-labelledby="dentista-titulo">
       <div class="container about">
-        <figure class="about__media about__media--portrait" data-reveal>
-          <img src="assets/img/dr-crezo-placeholder.svg" width="900" height="900" loading="lazy" decoding="async"
-               alt="Espaço reservado para a foto do Dr. Crezo, cirurgião-dentista">
-          <figcaption>Foto oficial em breve</figcaption>
+        <figure class="about__media--portrait" data-reveal>
+          <picture>
+            <source srcset="assets/img/dr-crezo.webp" type="image/webp">
+            <img src="assets/img/dr-crezo.png"
+                 width="900"
+                 height="1125"
+                 loading="lazy"
+                 decoding="async"
+                 alt="Retrato do Dr. Crezo, cirurgião-dentista (CRO-RJ 25610), de terno escuro e camisa branca, de braços cruzados">
+          </picture>
+          <figcaption class="sr-only">Dr. Crezo — CRO-RJ 25610</figcaption>
         </figure>
         <div class="about__content" data-reveal>
           <p class="eyebrow">Quem cuida de você</p>
