@@ -487,6 +487,19 @@ a:hover { color: var(--color-primary); }
 }
 .about__content p { color: var(--color-muted); }
 
+.about__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: var(--space-md);
+}
+
+.about__actions .btn svg {
+  flex: none;
+  display: block;
+}
+
 .checklist {
   list-style: none;
   padding: 0;
